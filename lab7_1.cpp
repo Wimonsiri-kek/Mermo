@@ -17,7 +17,7 @@ int main(){
             }
             count = 0;
         }
-    i++;
+    i ++;
     }
     if(count ==3){
         cout << "Good password.";
